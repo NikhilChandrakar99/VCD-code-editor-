@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .btn {
+    @apply px-5 py-2 rounded-lg font-semibold shadow-md transition transform;
+  }
+  .btn-primary {
+    @apply bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-white;
+  }
+}
+
+/* 👇 Add this custom animation class under @layer utilities */
+@layer utilities {
+  .animate-fade-in {
+  }
+}
+
+/* body helpers */
+html, body, #root {
+  height: 100%;
+}
+html {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+
+/* Custom small range slider thumb */
+input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  height: 12px;
+  width: 12px;
+  border-radius: 50%;
+  background: #0ea5e9; /* Tailwind sky-500 */
+  cursor: pointer;
+}
+input[type="range"]::-moz-range-thumb {
+  height: 12px;
+  width: 12px;
+  border-radius: 50%;
+  background: #0ea5e9;
+  cursor: pointer;
+}
